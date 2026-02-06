@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedal & Co. • Premium Bicycle Shop</title>
+    <link rel="stylesheet" href="Bicycle_Shop.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Nav -->
+    <nav class="floating-nav" id="nav">
+        <div class="nav-wrapper">
+            <a href="#" class="brand">
+                <div class="brand-icon"></div>
+                <span class="brand-text">PEDAL<span class="brand-accent">&CO.</span></span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="#shop" class="nav-link">Shop</a>
+                <a href="#ebikes" class="nav-link">E-Bikes</a>
+                <a href="#services" class="nav-link">Service</a>
+                <a href="#locations" class="nav-link">Locations</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="btn-icon search-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="m21 21-4.35-4.35"/>
+                    </svg>
+                </button>
+                <button class="btn-primary">Book Test Ride</button>
+            </div>
+            
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg">
+            <!-- CUSTOMIZE: Replace with your bike shop exterior photo -->
+            <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=1920&h=1080&fit=crop" alt="Bike Shop" class="hero-img">
+            <div class="hero-gradient"></div>
+            <div class="hero-noise"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-label">
+                    <span class="pulse-dot"></span>
+                    Open Now • Multiple Locations
+                </div>
+                
+                <h1 class="hero-heading">
+                    <span class="hero-line">WHERE</span>
+                    <span class="hero-line hero-line-big">PASSION</span>
+                    <span class="hero-line">MEETS PERFORMANCE</span>
+                </h1>
+                
+                <p class="hero-desc">Award-winning bike shop with premium brands and expert service. Locally owned and operated since 2001.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <div class="stat-num">500+</div>
+                        <div class="stat-label">Bikes in Stock</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num">⭐⭐⭐⭐⭐</div>
+                        <div class="stat-label">Highly Rated</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num">20+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <button class="btn-hero">Explore Bikes</button>
+                    <a href="#locations" class="btn-link">
+                        Find a Location
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14m-7-7 7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-hint">Scroll to discover</div>
+    </section>
+
+    <!-- Award Highlight -->
+    <section class="award-strip">
+        <div class="award-container">
+            <div class="award-img-wrap">
+                <!-- CUSTOMIZE: Replace with your award photo or certification -->
+                <img src="https://images.unsplash.com/photo-1486803032517-f8267d835310?w=400&h=400&fit=crop" alt="Award Winner" class="award-plaque">
+            </div>
+            <div class="award-content">
+                <div class="award-badge">🏆 CERTIFIED EXCELLENCE</div>
+                <h2>Award-Winning Service</h2>
+                <p>Recognized for exceptional customer service and industry expertise. Locally owned and operated with a commitment to building our cycling community through quality products and personalized care.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showroom -->
+    <section class="showroom">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-label">Our Space</div>
+                <h2 class="section-title">Premium Showroom Experience</h2>
+                <p class="section-desc">Modern showroom featuring hundreds of bikes from the world's top brands</p>
+            </div>
+            
+            <div class="gallery">
+                <div class="gallery-item featured" data-aos="fade-up">
+                    <!-- CUSTOMIZE: Replace with your showroom photo -->
+                    <img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?w=1200&h=600&fit=crop" alt="Showroom">
+                    <div class="gallery-info">
+                        <h3>Wall-to-Wall Selection</h3>
+                        <p>From mountain to road, e-bikes to kids</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                        <!-- CUSTOMIZE: Replace with kids bikes photo -->
+                        <img src="https://images.unsplash.com/photo-1519583272095-6433daf26b6e?w=400&h=400&fit=crop" alt="Kids Section">
+                        <div class="gallery-info">
+                            <h3>Kids Corner</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                        <!-- CUSTOMIZE: Replace with store interior photo -->
+                        <img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?w=400&h=400&fit=crop" alt="Store Interior">
+                        <div class="gallery-info">
+                            <h3>Premium Gear</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                        <!-- CUSTOMIZE: Replace with accessories photo -->
+                        <img src="https://images.unsplash.com/photo-1571333250630-f0230c320b6d?w=400&h=400&fit=crop" alt="Accessories">
+                        <div class="gallery-info">
+                            <h3>Accessories & Gear</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                        <!-- CUSTOMIZE: Replace with bikes display photo -->
+                        <img src="https://images.unsplash.com/photo-1576435728678-68d0fbf94e91?w=400&h=400&fit=crop" alt="Bikes Display">
+                        <div class="gallery-info">
+                            <h3>Latest Models</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-head centered">
+                <div class="section-label">What We Offer</div>
+                <h2 class="section-title">Built Different</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-box" data-aos="fade-up">
+                    <div class="service-visual">
+                        <!-- CUSTOMIZE: Replace with parts inventory photo -->
+                        <img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?w=600&h=400&fit=crop" alt="Parts Inventory">
+                    </div>
+                    <div class="service-tag">Service</div>
+                    <h3>Extensive Parts Stock</h3>
+                    <p>We stock a huge inventory of components and repair items to get you back rolling fast. Same-day service available.</p>
+                </div>
+                
+                <div class="service-box" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-visual">
+                        <!-- CUSTOMIZE: Replace with service department photo -->
+                        <img src="https://images.unsplash.com/photo-1486803032717-f8267d835310?w=600&h=400&fit=crop" alt="Service Department">
+                    </div>
+                    <div class="service-tag">Tech</div>
+                    <h3>Modern Service Dept</h3>
+                    <p>Professional service area with advanced tools and equipment. Fork rebuilds, wheel building, full suspension service.</p>
+                </div>
+                
+                <div class="service-box highlight" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">✓</div>
+                    <h3>Free Service For Life</h3>
+                    <p>Buy from us, get free tune-ups and adjustments forever. Our promise to you.</p>
+                    <div class="service-badge">Exclusive</div>
+                </div>
+                
+                <div class="service-box" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">⚡</div>
+                    <h3>E-Bike Specialists</h3>
+                    <p>50+ e-bikes in stock. Battery diagnostics, motor service, electronic shifting. We speak e-bike.</p>
+                </div>
+                
+                <div class="service-box" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">👥</div>
+                    <h3>Expert Fitting</h3>
+                    <p>Professional bike fitting services. Ride better, ride longer, eliminate discomfort.</p>
+                </div>
+                
+                <div class="service-box" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">🚴</div>
+                    <h3>Test Rides</h3>
+                    <p>Try before you buy. Free test rides on any bike. Find your perfect match.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-Bikes Spotlight -->
+    <section class="ebikes-spotlight" id="ebikes">
+        <div class="spotlight-bg"></div>
+        <div class="container">
+            <div class="spotlight-content">
+                <div class="spotlight-badge">⚡ Electric</div>
+                <h2 class="spotlight-title">50+ E-Bikes Ready to Ride</h2>
+                <p class="spotlight-desc">Your premier electric bike dealer. Top brands available with expert guidance. Test ride today.</p>
+                <button class="btn-spotlight">Browse E-Bikes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="brands">
+        <div class="container">
+            <div class="section-head centered">
+                <div class="section-label">Premium Brands</div>
+                <h2 class="section-title">We Carry the Best</h2>
+            </div>
+            
+            <div class="brands-marquee">
+                <div class="brands-track">
+                    <!-- CUSTOMIZE: Replace with your actual bike brands -->
+                    <div class="brand-card">
+                        <div class="brand-logo">BRAND ONE</div>
+                        <p>Mountain & Road</p>
+                    </div>
+                    <div class="brand-card">
+                        <div class="brand-logo">BRAND TWO</div>
+                        <p>Stylish Cruisers</p>
+                    </div>
+                    <div class="brand-card">
+                        <div class="brand-logo">BRAND THREE</div>
+                        <p>Elite Performance</p>
+                    </div>
+                    <div class="brand-card">
+                        <div class="brand-logo">BRAND FOUR</div>
+                        <p>E-Bike Innovation</p>
+                    </div>
+                    <div class="brand-card">
+                        <div class="brand-logo">BRAND FIVE</div>
+                        <p>Premium Quality</p>
+                    </div>
+                    <div class="brand-card">
+                        <div class="brand-logo">BRAND SIX</div>
+                        <p>Electric Adventure</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="locations" id="locations">
+        <div class="container">
+            <div class="section-head centered">
+                <div class="section-label">Find Us</div>
+                <h2 class="section-title">Multiple Locations</h2>
+            </div>
+            
+            <div class="locations-grid">
+                <!-- CUSTOMIZE: Replace with your actual locations -->
+                <div class="location-card featured" data-aos="fade-up">
+                    <div class="location-badge">Main Location</div>
+                    <h3>Downtown Store</h3>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>123 Main Street, Your City, ST 12345</span>
+                    </div>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>(555) 123-4567</span>
+                    </div>
+                    <div class="location-hours">
+                        <strong>Hours:</strong> Mon-Fri 10am-7pm • Sat 10am-6pm • Sun 11am-4pm
+                    </div>
+                    <button class="btn-location">Get Directions</button>
+                </div>
+                
+                <div class="location-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>North Side Location</h3>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>456 North Ave, Your City, ST 12345</span>
+                    </div>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>(555) 234-5678</span>
+                    </div>
+                    <button class="btn-location">Get Directions</button>
+                </div>
+                
+                <div class="location-card" data-aos="fade-up" data-aos-delay="200">
+                    <h3>East Side Location</h3>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>789 East Blvd, Your City, ST 12345</span>
+                    </div>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>(555) 345-6789</span>
+                    </div>
+                    <button class="btn-location">Get Directions</button>
+                </div>
+                
+                <div class="location-card" data-aos="fade-up" data-aos-delay="300">
+                    <h3>West Side Location</h3>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>321 West St, Your City, ST 12345</span>
+                    </div>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>(555) 456-7890</span>
+                    </div>
+                    <button class="btn-location">Get Directions</button>
+                </div>
+                
+                <div class="location-card" data-aos="fade-up" data-aos-delay="400">
+                    <h3>South Side Location</h3>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>654 South Dr, Your City, ST 12345</span>
+                    </div>
+                    <div class="location-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>(555) 567-8901</span>
+                    </div>
+                    <button class="btn-location">Get Directions</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-head centered">
+                <div class="section-label">Customer Love</div>
+                <h2 class="section-title">What Riders Say</h2>
+                <div class="rating-display">
+                    <div class="stars-big">★★★★★</div>
+                    <p>Highly Rated • Trusted by Thousands</p>
+                </div>
+            </div>
+            
+            <div class="testimonials-carousel" id="testimonialCarousel">
+                <div class="testimonial-item active">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-quote">"Best bike shop in town! The staff is incredibly knowledgeable and the free service for life is an amazing value. I've bought multiple bikes here and wouldn't go anywhere else."</p>
+                    <div class="testimonial-author">— Sarah M.</div>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-quote">"Locally owned and it shows. The owners have built something special here. Expert service, great selection, and they genuinely care about the cycling community."</p>
+                    <div class="testimonial-author">— Mike R.</div>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-quote">"The e-bike selection is unmatched. I test rode several different models and the staff was patient and helpful throughout. Love my new bike!"</p>
+                    <div class="testimonial-author">— Jennifer K.</div>
+                </div>
+            </div>
+            
+            <div class="carousel-dots" id="carouselDots">
+                <button class="dot active" data-index="0"></button>
+                <button class="dot" data-index="1"></button>
+                <button class="dot" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Find Your Ride?</h2>
+                <p>Visit any of our locations. Test rides available daily.</p>
+                <div class="cta-buttons">
+                    <button class="btn-cta-primary">Shop All Bikes</button>
+                    <button class="btn-cta-secondary">Schedule Test Ride</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="brand-icon"></div>
+                        <span>PEDAL<span class="brand-accent">&CO.</span></span>
+                    </div>
+                    <!-- CUSTOMIZE: Replace with your business info -->
+                    <p>Locally owned and operated since 2001. Your premier bike shop for quality bicycles and expert service.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="18" cy="6" r="1"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Shop</h4>
+                        <ul>
+                            <li><a href="#">Mountain Bikes</a></li>
+                            <li><a href="#">Road Bikes</a></li>
+                            <li><a href="#">E-Bikes</a></li>
+                            <li><a href="#">Cruisers</a></li>
+                            <li><a href="#">Kids Bikes</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#">Bike Repair</a></li>
+                            <li><a href="#">Bike Fitting</a></li>
+                            <li><a href="#">E-Bike Service</a></li>
+                            <li><a href="#">Test Rides</a></li>
+                            <li><a href="#">Trade-Ins</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Locations</a></li>
+                            <li><a href="#">Events</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pedal & Co. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Bicycle_Shop.js"></script>
+</body>
+</html>
